@@ -26,7 +26,7 @@ GRAF_DIR = BASE_DIR / "graficos_estadisticos"
 RES_DIR = BASE_DIR / "resultados_estadisticos"
 
 OUT_DOCX = BASE_DIR / "INFORME_PROYECTO_FINAL_CIENCIA_DATOS_RENSO_CHOQUEPATA_UNAP.docx"
-GITHUB_URL = "https://github.com/Renso-Choquepata/Proyecto-Final-Ciencia-Datos-QGIS-Puno"
+GITHUB_URL = "https://github.com/Renso-Choquepata/An-lisis-Geoespacial-de-la-Presi-n-Ambiental-Minera-Qgis"
 
 # Colors matching user's UNA PUNO template PDF
 COL_CRIMSON = "C81E45"

@@ -57,7 +57,7 @@ Todo el proyecto está configurado con **100 % rutas relativas**, por lo que fun
 ### Paso 1: Abrir el archivo maestro de QGIS
 1. Clona o descarga este repositorio en tu equipo:
    ```bash
-   git clone https://github.com/Renso-Choquepata/Proyecto-Final-Ciencia-Datos-QGIS-Puno.git
+   git clone https://github.com/Renso-Choquepata/An-lisis-Geoespacial-de-la-Presi-n-Ambiental-Minera-Qgis.git
    ```
 2. Haz **doble clic** directamente sobre el archivo de la raíz:
    - **`PROYECTO_FINAL_PUNO_QGIS.qgz`**
