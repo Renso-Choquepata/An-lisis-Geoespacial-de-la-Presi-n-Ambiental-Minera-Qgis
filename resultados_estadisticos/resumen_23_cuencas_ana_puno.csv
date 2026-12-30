@@ -1,0 +1,24 @@
+﻿codigo_uh,nombre_cuenca,region_hidro,vertiente,disp_per_capita,estres_hidrico,area_puno_km2,pam_total,pam_labores,pam_residuos,pam_infra,bofedales_cnt,bofedales_ha,bof_critico_ha,bof_riesgo3km_ha,bof_sano_ha,concesiones_ha,glaciares_km2,glaciares_hm3,vias_nac_km,vias_dep_km,vias_vec_km,vias_total_km,indice_vuln
+0155,Intercuenca 0155,Región Hidrográfica del Titicaca,Vertiente del Titicaca,-,Sin dato,451.02,169,108,61,0,435,769.44,52.65,110.01,659.43,0.0,0.0,0.0,0.0,24.2,113.5,137.7,84.8
+0174,Cuenca Ilpa,Región Hidrográfica del Titicaca,Vertiente del Titicaca,> 5000 m3,Sin presión,1239.32,75,32,29,14,353,282.64,6.78,33.62,249.02,9824.95,0.0,0.0,38.7,78.9,286.4,404.0,80.2
+0156,Cuenca Callaccame,Región Hidrográfica del Titicaca,Vertiente del Titicaca,> 5000 m3,Sin presión,1282.45,32,17,15,0,1169,6341.24,13.72,67.45,6273.79,0.0,0.0,0.0,84.4,58.1,296.1,438.6,65.1
+1318,Cuenca Tambo,Región Hidrografica del Pacífico,Vertiente del Pacífico,> 5000 m3,Sin presión,1642.84,60,31,20,9,48,139.5,0.97,6.09,133.41,4954.29,0.0,0.0,97.1,2.4,177.9,277.4,64.8
+016,Cuenca Ilave,Región Hidrográfica del Titicaca,Vertiente del Titicaca,5000 m3 - 1700 m3,Estrés hídrico ocasional,7819.92,4,2,2,0,4664,15847.89,3.56,112.95,15734.94,14602.03,0.0,0.0,195.5,19.5,880.4,1095.4,62.6
+019,Cuenca Azángaro,Región Hidrográfica del Titicaca,Vertiente del Titicaca,> 5000 m3,Sin presión,8790.38,71,40,27,4,64,46.52,0.0,1.58,44.94,36116.52,6.568,135.2,287.9,248.0,1012.3,1548.2,62.1
+46648,Cuenca Inambari,Región Hidrográfica del Amazonas,Vertiente del Atlántico (Amazonas),> 5000 m3,Sin presión,13658.87,127,75,43,9,0,0.0,0.0,0.0,0.0,87006.15,54.345,1374.57,310.0,566.1,1161.7,2037.8,61.8
+0176,Cuenca Coata,Región Hidrográfica del Titicaca,Vertiente del Titicaca,5000 m3 - 1700 m3,Estrés hídrico ocasional,4899.68,67,42,22,3,29,40.82,0.0,0.0,40.82,39708.8,0.0,0.0,126.8,219.7,847.9,1194.4,54.1
+0178,Cuenca Huancané,Región Hidrográfica del Titicaca,Vertiente del Titicaca,> 5000 m3,Sin presión,3631.19,28,15,8,5,0,0.0,0.0,0.0,0.0,5700.14,0.0,0.0,143.4,117.6,825.3,1086.3,42.3
+018,Cuenca Pucará,Región Hidrográfica del Titicaca,Vertiente del Titicaca,> 5000 m3,Sin presión,5548.57,12,11,1,0,225,506.64,0.0,0.0,506.64,37425.61,0.246,1.35,227.1,166.1,934.6,1327.8,33.9
+46644,Cuenca Tambopata,Región Hidrográfica del Amazonas,Vertiente del Atlántico (Amazonas),> 5000 m3,Sin presión,7615.57,1,0,1,0,0,0.0,0.0,0.0,0.0,11314.19,0.0,0.0,75.7,27.2,180.0,282.9,19.6
+0172,Cuenca Suches,Región Hidrográfica del Titicaca,Vertiente del Titicaca,> 5000 m3,Sin presión,1144.03,2,2,0,0,0,0.0,0.0,0.0,0.0,8759.31,16.631,483.6,50.6,13.8,126.9,191.3,19.5
+0179,Intercuenca Ramis,Región Hidrográfica del Titicaca,Vertiente del Titicaca,5000 m3 - 1700 m3,Estrés hídrico ocasional,1430.58,1,0,1,0,0,0.0,0.0,0.0,0.0,1085.63,0.0,0.0,66.4,150.5,408.5,625.4,16.5
+0173,Intercuenca 0173,Región Hidrográfica del Titicaca,Vertiente del Titicaca,-,Sin dato,794.14,1,1,0,0,0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,54.8,40.0,393.1,487.9,10.8
+4999,Intercuenca Alto Apurímac,Región Hidrográfica del Amazonas,Vertiente del Atlántico (Amazonas),> 5000 m3,Sin presión,34.1,0,0,0,0,0,0.0,0.0,0.0,0.0,13.49,0.0,0.0,0.0,0.0,0.0,0.0,3.5
+0171,Intercuenca 0171,Región Hidrográfica del Titicaca,Vertiente del Titicaca,-,Sin dato,969.76,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,79.2,0.0,314.5,393.7,0.0
+0175,Intercuenca 0175,Región Hidrográfica del Titicaca,Vertiente del Titicaca,-,Sin dato,273.49,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,18.6,124.5,143.1,0.0
+0157,Intercuenca 0157,Región Hidrográfica del Titicaca,Vertiente del Titicaca,-,Sin dato,1876.81,0,0,0,0,164,163.67,0.0,0.0,163.67,0.0,0.0,0.0,150.5,106.2,919.9,1176.6,0.0
+0152,Cuenca Mauri Chico,Región Hidrográfica del Titicaca,Vertiente del Titicaca,> 5000 m3,Sin presión,841.12,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,37.5,148.3,185.8,0.0
+0144,Cuenca Mauri,Región Hidrográfica del Titicaca,Vertiente del Titicaca,> 5000 m3,Sin presión,864.64,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,15.5,66.7,100.9,183.1,0.0
+4994,Cuenca Urubamba,Región Hidrográfica del Amazonas,Vertiente del Atlántico (Amazonas),> 5000 m3,Sin presión,30.23,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,7.633,478.97,0.0,0.0,1.5,1.5,0.0
+46643,Intercuenca Medio Bajo Madre de Dios,Región Hidrográfica del Amazonas,Vertiente del Atlántico (Amazonas),> 5000 m3,Sin presión,2052.98,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,19.6,0.0,0.0,19.6,0.0
+134,Cuenca Camaná,Región Hidrografica del Pacífico,Vertiente del Pacífico,> 5000 m3,Sin presión,122.67,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.2,3.2,0.0

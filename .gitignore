@@ -1,0 +1,12 @@
+# Datos crudos nacionales sin recortar (superan 100 MB; ya están preprocesados en capas_geoespaciales/*.gpkg)
+datos_crudos/
+
+# Archivos temporales de Python y sistema
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.qgz~
+*.qgs~
+*.gpkg-shm
+*.gpkg-wal
